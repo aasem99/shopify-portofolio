@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aasem Henedy | Shopify stores for startups</title>
+<meta name="claude:search" content="A portfolio and price page for Aasem Henedy, who builds Shopify stores for startups. Visitors can see the Luma Nest store, compare Basic, Pro and Premium packages in EGP, and get in touch by WhatsApp or email.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;color-scheme:light;--bg:#f4f6fb;--card:#fff;--ink:#17214a;--soft:#56608a;--line:#d5dbeb;--accent:#8a2f6b;--on:#fff;--tint:#dcefe6;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#10152b;--card:#1a2140;--ink:#eef0fb;--soft:#aab2d5;--line:#303a66;--accent:#f0a6d2;--on:#2a0c1f;--tint:#1d3a35}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#10152b;--card:#1a2140;--ink:#eef0fb;--soft:#aab2d5;--line:#303a66;--accent:#f0a6d2;--on:#2a0c1f;--tint:#1d3a35}
+*{box-sizing:inherit;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif}
+main{max-width:1060px;margin:auto;padding:0 20px}
+h1,h2,h3,.price{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+h1{font-size:clamp(2.4rem,6vw,4rem)}h2{font-size:2rem;margin-bottom:20px}h3{font-size:1.35rem}
+section{padding:48px 0;border-top:1px solid var(--line)}
+p{max-width:62ch}.soft{color:var(--soft)}
+a{color:var(--accent)}a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn{display:inline-block;background:var(--accent);color:var(--on);padding:11px 20px;border-radius:8px;font-weight:600;text-decoration:none}
+.line{background:none;color:var(--accent);box-shadow:inset 0 0 0 2px var(--accent)}
+header{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:40px;align-items:center;padding:56px 0}
+header p{margin:18px 0 26px}.row{display:flex;flex-wrap:wrap;gap:12px}
+.window{display:block;background:var(--card);border:2px solid var(--ink);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink)}
+.bar{border-bottom:2px solid var(--ink);padding:8px 14px;font-size:.85rem;overflow-wrap:anywhere}
+.shop{padding:18px}.tags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.tags span{background:var(--tint);padding:2px 10px;border-radius:20px;font-size:.85rem}
+.item{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:.95rem}
+.item b{white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.plan.best{border:3px solid var(--accent)}
+.price{font-size:2.2rem}.price small{font-size:1rem;color:var(--soft)}
+ul{padding-left:18px}.plan ul{flex:1}.plan .btn{text-align:center}
+ol{padding-left:20px;max-width:65ch}li{margin-bottom:6px}
+footer{padding:48px 0;border-top:1px solid var(--line)}
+.shop{transition:opacity .3s}.demo{padding:18px}.demo input,select{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.pick button{font:inherit;font-size:.9rem;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:4px 12px}.pick button[aria-pressed=true]{border:2px solid var(--ink);font-weight:600}
+.pick i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px}
+.view{--brand:#8a2f6b;border:1px solid var(--line);border-radius:10px;overflow:hidden}.hero{background:var(--brand);color:#fff;padding:18px;transition:background .5s}.hero h3{overflow-wrap:anywhere}
+.goods{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:10px;text-align:center;font-size:.8rem}.goods div{animation:pop .5s backwards}.goods div:nth-child(2){animation-delay:.1s}.goods div:nth-child(3){animation-delay:.2s}.goods span{display:block;font-size:2rem;background:var(--tint);border-radius:8px;padding:8px 0}
+@keyframes pop{from{opacity:0;transform:scale(.6)}}@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+header>*{animation:rise .7s backwards}header>*+*{animation-delay:.2s}
+.plan,.btn{transition:transform .2s}.plan:hover,.btn:hover{transform:translateY(-4px)}
+.wait{opacity:0;transform:translateY(30px)}section,footer{transition:opacity .6s,transform .6s}
+nav{position:sticky;top:0;z-index:9;background:var(--card);border-bottom:1px solid var(--line);padding:env(safe-area-inset-top,0px) 20px 0}
+nav div{max-width:1020px;margin:auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;padding:12px 0}nav a{text-decoration:none;color:var(--ink);margin-right:14px;font-weight:600}html{scroll-padding-top:100px}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:32px;align-items:center}.split svg{width:100%;height:auto}
+.case{background:var(--ink);color:var(--bg);border-radius:18px;padding:28px}.case a.btn{margin-top:18px}
+.mock{background:var(--card);color:var(--ink);border-radius:12px;overflow:hidden;transform:rotate(2deg);transition:transform .4s}.case:hover .mock{transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div><a href="#top">Aasem Henedy</a><span><a href="#shopify">Shopify</a><a href="#plans">Packages</a><a href="#work">My work</a><a href="#contact">Contact</a></span></div></nav>
+<main id="top">
+<header>
+<div>
+<h1>Your startup’s Shopify store, set up and ready to sell</h1>
+<p class="soft">I’m Aasem Henedy, a full-stack developer in Alexandria. I set up your store, shape the theme around your brand, add your products and connect your domain.</p>
+<div class="row"><a class="btn" href="#plans">See packages</a><a class="btn line" href="#work">See my previous work</a></div>
+</div>
+<div class="window">
+<div class="bar" id="url">yourstore.myshopify.com</div>
+<div class="demo">
+<input id="name" maxlength="24" placeholder="Type your store name" aria-label="Your store name">
+<div class="pick" id="kind"><button aria-pressed="true" data-v="👗,👜,👟">Fashion</button><button aria-pressed="false" data-v="🧴,💄,🪞">Beauty</button><button aria-pressed="false" data-v="☕,🍪,🍯">Food</button></div>
+<div class="pick" id="colour"><button aria-pressed="true" data-v="#8a2f6b"><i style="background:#8a2f6b"></i>Plum</button><button aria-pressed="false" data-v="#1f4fa8"><i style="background:#1f4fa8"></i>Blue</button><button aria-pressed="false" data-v="#17664f"><i style="background:#17664f"></i>Green</button></div>
+<div class="view" id="view"><div class="hero"><h3 id="title">Your Store</h3>New collection is here</div><div class="goods" id="goods"></div></div>
+</div>
+</div>
+</header>
+
+<section id="shopify" class="split">
+<div><h2>Why build your store on Shopify</h2>
+<ul><li>Manage products, orders and stock in one place</li><li>Works on phones and computers</li><li>Take online payments or cash on delivery</li><li>Add features with apps as you grow</li></ul></div>
+<svg viewBox="0 0 320 230" role="img" aria-label="Illustration of an online storefront"><rect x="30" y="60" width="260" height="160" rx="10" fill="var(--card)" stroke="var(--ink)" stroke-width="4"/><path d="M20 70L45 20H275L300 70Z" fill="var(--accent)"/><path d="M20 70q28 34 56 0q28 34 56 0q28 34 56 0q28 34 56 0q28 34 56 0Z" fill="var(--accent)"/><rect x="55" y="115" width="120" height="70" rx="6" fill="var(--tint)"/><rect x="200" y="115" width="65" height="105" rx="6" fill="var(--ink)"/><text x="115" y="158" text-anchor="middle" font-size="22" font-weight="700" fill="var(--ink)">OPEN</text></svg>
+</section>
+
+<section id="plans">
+<h2>Choose your package</h2>
+<div class="grid">
+<div class="plan"><h3>Basic</h3><p class="soft">For testing your first idea</p><div class="price">12,000 <small>EGP once</small></div>
+<ul><li>Shopify store setup</li><li>Theme set to your logo and colours</li><li>Up to 20 products</li><li>Home, contact and policy pages</li><li>Payment and shipping setup</li><li>About 1 week</li></ul>
+<a class="btn line" data-plan="Basic">Ask about Basic</a></div>
+<div class="plan best"><h3>Pro</h3><p class="soft">My recommendation for most new brands</p><div class="price">25,000 <small>EGP once</small></div>
+<ul><li>Everything in Basic</li><li>Custom homepage design</li><li>Up to 60 products in collections</li><li>Menus, search and filters</li><li>Domain connection</li><li>Testing and handover session</li><li>About 2 to 3 weeks</li></ul>
+<a class="btn" data-plan="Pro">Ask about Pro</a></div>
+<div class="plan"><h3>Premium</h3><p class="soft">For brands about to run ads</p><div class="price">40,000 <small>EGP once</small></div>
+<ul><li>Everything in Pro</li><li>Up to 150 products</li><li>Arabic and English</li><li>Meta Pixel, TikTok Pixel and GA4</li><li>Live shopping section, depending on app support</li><li>About 4 weeks</li></ul>
+<a class="btn line" data-plan="Premium">Ask about Premium</a></div>
+</div>
+</section>
+
+<section>
+<h2>Monthly management, if you want it</h2>
+<div class="grid">
+<div><h3>Essential</h3><p>5,000 EGP a month</p><p class="soft">Up to 15 new products, product detail, price and stock updates, basic homepage changes.</p></div>
+<div><h3>Growth</h3><p>8,000 EGP a month</p><p class="soft">Up to 30 new products, everything in Essential, collections, promo banners and live shopping updates.</p></div>
+<div><h3>Premium care</h3><p>10,000 EGP a month</p><p class="soft">Up to 60 new products, everything in Growth, more frequent promotions and a monthly performance review.</p></div>
+</div>
+</section>
+
+<section id="work">
+<h2>See my previous work</h2>
+<div class="case split">
+<div><h3>Luma Nest</h3><p>A beauty, baby and home store built from start to finish: theme, homepage, product catalogue, collections, navigation and checkout settings.</p>
+<a class="btn" href="https://lumanesteg.myshopify.com/" target="_blank" rel="noopener">Visit the live store</a></div>
+<div class="mock"><div class="bar">lumanesteg.myshopify.com</div><div class="shop" style="padding:18px"><div class="tags"><span>Beauty</span><span>Baby</span><span>Home</span><span>Skincare</span><span>Haircare</span></div>
+<div class="item"><span>Cosrx Advanced Snail 92 Cream</span><b>LE 1,080</b></div><div class="item"><span>Cloud Night Light, White</span><b>LE 1,775</b></div><div class="item"><span>Fox Night Light, Orange</span><b>LE 1,655</b></div></div></div>
+</div>
+</section>
+
+<section>
+<h2>How we work</h2>
+<ol><li>We agree on the package and you pay 50% to start.</li><li>You send your logo, colours, product details, photos and policies.</li><li>I build the store and you review it.</li><li>You pay the other 50%, then I hand the store over.</li></ol>
+<p class="soft">Not included: Shopify subscription, domain, paid themes, third-party apps and payment gateway fees. Timelines start once I have your content.</p>
+</section>
+
+<footer id="contact">
+<h2>Tell me what you want to sell</h2>
+<div class="row"><a class="btn" data-plan="">Message me on WhatsApp</a><a class="btn line" href="mailto:aasemmm99@hotmail.com">aasemmm99@hotmail.com</a></div>
+</footer>
+</main>
+<script>
+document.querySelectorAll('[data-plan]').forEach(function(a){
+var p=a.dataset.plan;
+a.href='https://wa.me/201093599946?text='+encodeURIComponent('Hi Aasem, I’d like a Shopify store'+(p?' ('+p+' package)':'')+'.');
+a.target='_blank';a.rel='noopener';
+});
+var $=function(i){return document.getElementById(i)};
+function goods(v){$('goods').innerHTML=v.split(',').map(function(e,i){return '<div><span>'+e+'</span>'+(350+i*150)+' EGP</div>'}).join('')}
+goods('👗,👜,👟');
+$('name').oninput=function(){var n=this.value.trim();$('title').textContent=n||'Your Store';$('url').textContent=(n.toLowerCase().replace(/[^a-z0-9]+/g,'')||'yourstore')+'.myshopify.com'};
+['kind','colour'].forEach(function(id){$(id).onclick=function(e){var b=e.target.closest('button');if(!b)return;this.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});if(id==='kind')goods(b.dataset.v);else $('view').style.setProperty('--brand',b.dataset.v)}});
+if('IntersectionObserver' in window){var o=new IntersectionObserver(function(l){l.forEach(function(x){if(x.isIntersecting){x.target.classList.remove('wait');o.unobserve(x.target)}})});document.querySelectorAll('section,footer').forEach(function(s){s.classList.add('wait');o.observe(s)})}
+</script>
+</body>
+</html>
